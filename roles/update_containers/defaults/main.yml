@@ -43,6 +43,14 @@ cifmw_update_containers_cindervolumes_extra: {}
 cifmw_update_containers_manilashares:
   - default
 cifmw_update_containers_watcher: false
+
+# Optional full image URI for RabbitMQ only. When set, OpenStackVersion
+# spec.customContainerImages.rabbitmqImage uses this value instead of the
+# composed path from cifmw_update_containers_registry / _org / _name_prefix /
+# _tag (see templates/update_containers.j2).
+# Example:
+# cifmw_update_containers_rabbitmq_image: quay.io/podified-antelope-centos9/openstack-rabbitmq:current-podified
+
 # cifmw_update_containers_ansibleee_image_url:
 # cifmw_update_containers_edpm_image_url:
 # cifmw_update_containers_ipa_image_url:
