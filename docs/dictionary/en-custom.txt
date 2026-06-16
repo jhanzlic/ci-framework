@@ -1,3 +1,4 @@
+ACL
 AES
 APIs
 Amartya
@@ -11,6 +12,7 @@ ICSP
 IDMS
 ImageDigestMirrorSet
 ImageTagMirrorSet
+ITMS
 IMVHO
 IdP
 Idempotency
@@ -18,9 +20,11 @@ LDAP
 LLM
 MachineConfig
 Marjanovic
+MiB
 Nemanja
 NICs
 NodeHealthCheck
+PV
 PyYAML
 RHCOS
 SNO
@@ -554,6 +558,7 @@ rnkhwaejdughvnuzsdz
 ro
 rolename
 rootdevicehints
+rootfs
 rpms
 rpmss
 rsa
@@ -637,6 +642,7 @@ undercloud
 unicast
 unittest
 unmanaged
+unallocated
 uoyt
 uri
 usermod
